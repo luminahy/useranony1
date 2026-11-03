@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Yuming 👋
 
-<!--
-**useranony1/useranony1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm curious about what happens when AI moves beyond the chat box: seeing the world, making decisions, and helping robots work in the real world.
 
-Here are some ideas to get you started:
+### 🔍 What I'm exploring
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Embodied intelligence:** Vision-Language-Action (VLA) and robotics
+- **Reasoning and teamwork:** LLMs, AI agents, and multi-agent systems
+- **Beyond text:** Multimodal AI
+- **AI in industry:** Intelligent welding and industrial robotics
+
+### 💡 A question I keep coming back to
+
+How can we turn powerful AI models into reliable tools for real industrial tasks?
+
+📫 **Say hello:** [zym1013@163.com](mailto:zym1013@163.com)
