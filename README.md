@@ -1,4 +1,4 @@
-# Hi, I'm Yuming 👋
+# Hi, I'm Lumina 👋
 
 I'm curious about what happens when AI moves beyond the chat box: seeing the world, making decisions, and helping robots work in the real world.
 
